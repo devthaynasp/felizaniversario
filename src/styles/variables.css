@@ -1,0 +1,16 @@
+:root {
+    --cor-fundo: #36a2d4;
+    --cor-primaria: #000000;
+    --cor-secundaria: #ffdd4c; 
+    --cor-texto-principal: #333333;
+    --cor-texto-secundario: #ffffff;
+    --cor-vela: #187bbd;
+    
+    --fonte-titulo: 'Georgia', serif;
+    --fonte-corpo: 'Arial', sans-serif;
+    --tamanho-titulo: 3rem;       
+    --espacamento-padrao: 1.5rem;
+    
+    --sombra-texto: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    --sombra-caixa: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
